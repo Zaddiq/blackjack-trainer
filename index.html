@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blackjack Trainer</title><link rel="stylesheet" href="style.css">
+<main><h1>Blackjack Trainer</h1>
+<div class="row"><label>Practice <select id="focus"><option value="all">all hands</option><option value="hard">hard totals</option><option value="soft">soft totals</option><option value="pair">pairs</option><option value="missed">missed hands only</option></select></label></div>
+<section class="box"><b>Dealer</b><div class="cards" id="dc"></div></section>
+<section class="box"><b>You</b> <span id="total"></span><div class="cards" id="hand"></div></section>
+<p id="msg" role="status"></p>
+<div class="moves"><button id="hit">Hit</button><button id="stand">Stand</button><button id="double">Double</button><button id="split">Split</button></div>
+<button id="next" hidden>Next hand</button>
+<p class="dim" id="score"></p>
+<details><summary>Settings</summary>
+<p><label>Dealer on soft 17 <select id="s17"><option value="1">hits</option><option value="0">stands</option></select></label></p>
+<p class="dim">Basic strategy for a multi-deck game, doubling allowed after a split, no surrender. Never take insurance.</p>
+<button id="reset" class="plain">Clear my progress</button></details>
+</main>
+<script src="strategy.js"></script><script src="app.js"></script>
+</html>
